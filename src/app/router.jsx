@@ -4,6 +4,7 @@ import NotFoundPage from "../pages/NotFoundPage.jsx";
 import LoginPage from "../pages/auth/LoginPage.jsx";
 import SignupPage from "../pages/auth/SignupPage.jsx";
 import OtpPage from "../pages/auth/OtpPage.jsx";
+import MfaPage from "../pages/auth/MfaPage.jsx";
 
 export const router = createBrowserRouter([
   {
@@ -21,6 +22,10 @@ export const router = createBrowserRouter([
   {
     path: PATHS.verifyOtp,
     element: <OtpPage />,
+  },
+  {
+    path: PATHS.mfa,
+    element: <MfaPage />,
   },
   {
     path: "*",
