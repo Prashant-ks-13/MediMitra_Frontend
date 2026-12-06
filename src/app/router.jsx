@@ -2,6 +2,7 @@ import { createBrowserRouter, Navigate } from "react-router-dom";
 import { PATHS } from "./paths.js";
 import NotFoundPage from "../pages/NotFoundPage.jsx";
 import LoginPage from "../pages/auth/LoginPage.jsx";
+import SignupPage from "../pages/auth/SignupPage.jsx";
 
 export const router = createBrowserRouter([
   {
@@ -11,6 +12,10 @@ export const router = createBrowserRouter([
   {
     path: PATHS.login,
     element: <LoginPage />,
+  },
+  {
+    path: PATHS.signup,
+    element: <SignupPage />,
   },
   {
     path: "*",
