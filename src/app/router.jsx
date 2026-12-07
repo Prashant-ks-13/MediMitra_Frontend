@@ -7,6 +7,9 @@ import OtpPage from "../pages/auth/OtpPage.jsx";
 import MfaPage from "../pages/auth/MfaPage.jsx";
 import DashboardPage from "../pages/dashboard/DashboardPage.jsx";
 import RecordsPage from "../pages/records/RecordsPage.jsx";
+import DoctorsPage from "../pages/doctors/DoctorsPage.jsx";
+import DoctorBookingPage from "../pages/doctors/DoctorBookingPage.jsx";
+import AppointmentDetailsPage from "../pages/appointments/AppointmentDetailsPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
 
@@ -44,6 +47,18 @@ export const router = createBrowserRouter([
           {
             path: PATHS.records,
             element: <RecordsPage />,
+          },
+          {
+            path: PATHS.doctors,
+            element: <DoctorsPage />,
+          },
+          {
+            path: PATHS.doctorBooking,
+            element: <DoctorBookingPage />,
+          },
+          {
+            path: PATHS.appointmentDetails,
+            element: <AppointmentDetailsPage />,
           },
         ],
       },
