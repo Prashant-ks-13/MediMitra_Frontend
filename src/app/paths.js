@@ -4,4 +4,5 @@ export const PATHS = {
   verifyOtp: "/verify-otp",
   mfa: "/mfa",
   dashboard: "/dashboard",
+  records: "/records",
 };
