@@ -1,0 +1,45 @@
+import { createBrowserRouter, Navigate } from "react-router-dom";
+import { PATHS } from "./paths.js";
+import NotFoundPage from "../pages/NotFoundPage.jsx";
+import LoginPage from "../pages/auth/LoginPage.jsx";
+import SignupPage from "../pages/auth/SignupPage.jsx";
+import OtpPage from "../pages/auth/OtpPage.jsx";
+import MfaPage from "../pages/auth/MfaPage.jsx";
+import DashboardPage from "../pages/dashboard/DashboardPage.jsx";
+import ProtectedRoute from "./ProtectedRoute.jsx";
+
+export const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Navigate to={PATHS.login} replace />,
+  },
+  {
+    path: PATHS.login,
+    element: <LoginPage />,
+  },
+  {
+    path: PATHS.signup,
+    element: <SignupPage />,
+  },
+  {
+    path: PATHS.verifyOtp,
+    element: <OtpPage />,
+  },
+  {
+    path: PATHS.mfa,
+    element: <MfaPage />,
+  },
+  {
+    element: <ProtectedRoute />,
+    children: [
+      {
+        path: PATHS.dashboard,
+        element: <DashboardPage />,
+      },
+    ],
+  },
+  {
+    path: "*",
+    element: <NotFoundPage />,
+  },
+]);
