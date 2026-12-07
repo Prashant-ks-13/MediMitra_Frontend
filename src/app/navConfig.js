@@ -17,7 +17,7 @@ export const NAV_SECTIONS = [
   {
     title: "Bookings",
     items: [
-      { label: "Doctors", path: "/doctors", status: "planned" },
+      { label: "Doctors", path: PATHS.doctors, status: "active" },
       { label: "Lab tests", path: "/labs", status: "planned" },
       { label: "Payments", path: "/payments", status: "planned" },
     ],
