@@ -54,9 +54,9 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Medical records timeline | `/records` | Done |
 | Document upload | `/documents/upload` | Planned |
 | Extraction review & confirm | `/documents/:id/review` | Planned |
-| Doctor directory & search | `/doctors` | Planned |
-| Doctor slots & booking | `/doctors/:id/book` | Planned |
-| Appointment details | `/appointments/:id` | Planned |
+| Doctor directory & search | `/doctors` | Done |
+| Doctor slots & booking | `/doctors/:id/book` | Done |
+| Appointment details | `/appointments/:id` | Done |
 | Lab test catalogue | `/labs` | Planned |
 | Lab order booking | `/labs/:id/book` | Planned |
 | Lab order tracking & results | `/lab-orders/:id` | Planned |
