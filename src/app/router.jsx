@@ -6,6 +6,7 @@ import SignupPage from "../pages/auth/SignupPage.jsx";
 import OtpPage from "../pages/auth/OtpPage.jsx";
 import MfaPage from "../pages/auth/MfaPage.jsx";
 import DashboardPage from "../pages/dashboard/DashboardPage.jsx";
+import RecordsPage from "../pages/records/RecordsPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
 
@@ -39,6 +40,10 @@ export const router = createBrowserRouter([
           {
             path: PATHS.dashboard,
             element: <DashboardPage />,
+          },
+          {
+            path: PATHS.records,
+            element: <RecordsPage />,
           },
         ],
       },
