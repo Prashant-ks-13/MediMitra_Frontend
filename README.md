@@ -45,11 +45,11 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 
 | Page | Route | Status |
 | --- | --- | --- |
-| Login | `/login` | In progress |
-| Sign up | `/signup` | In progress |
-| OTP verification | `/verify-otp` | In progress |
-| MFA challenge | `/mfa` | In progress |
-| Dashboard / health overview | `/dashboard` | Planned |
+| Login | `/login` | Done |
+| Sign up | `/signup` | Done |
+| OTP verification | `/verify-otp` | Done |
+| MFA challenge | `/mfa` | Done |
+| Dashboard / health overview | `/dashboard` | Done |
 | Family & caregiver access | `/family` | Planned |
 | Medical records timeline | `/records` | Planned |
 | Document upload | `/documents/upload` | Planned |
