@@ -1,0 +1,33 @@
+import { PATHS } from "./paths.js";
+
+export const NAV_SECTIONS = [
+  {
+    title: "Overview",
+    items: [{ label: "Dashboard", path: PATHS.dashboard, status: "active" }],
+  },
+  {
+    title: "Health",
+    items: [
+      { label: "Medical records", path: "/records", status: "planned" },
+      { label: "Documents", path: "/documents", status: "planned" },
+      { label: "AI insights", path: "/insights", status: "planned" },
+      { label: "AI assistant", path: "/assistant", status: "planned" },
+    ],
+  },
+  {
+    title: "Bookings",
+    items: [
+      { label: "Doctors", path: "/doctors", status: "planned" },
+      { label: "Lab tests", path: "/labs", status: "planned" },
+      { label: "Payments", path: "/payments", status: "planned" },
+    ],
+  },
+  {
+    title: "Account",
+    items: [
+      { label: "Family & caregivers", path: "/family", status: "planned" },
+      { label: "Consents", path: "/consents", status: "planned" },
+      { label: "Settings", path: "/settings", status: "planned" },
+    ],
+  },
+];
