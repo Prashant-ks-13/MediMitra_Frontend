@@ -51,7 +51,7 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | MFA challenge | `/mfa` | Done |
 | Dashboard / health overview | `/dashboard` | Done |
 | Family & caregiver access | `/family` | Planned |
-| Medical records timeline | `/records` | Planned |
+| Medical records timeline | `/records` | Done |
 | Document upload | `/documents/upload` | Planned |
 | Extraction review & confirm | `/documents/:id/review` | Planned |
 | Doctor directory & search | `/doctors` | Planned |
