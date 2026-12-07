@@ -7,6 +7,7 @@ import OtpPage from "../pages/auth/OtpPage.jsx";
 import MfaPage from "../pages/auth/MfaPage.jsx";
 import DashboardPage from "../pages/dashboard/DashboardPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
+import AppLayout from "./layouts/AppLayout.jsx";
 
 export const router = createBrowserRouter([
   {
@@ -33,8 +34,13 @@ export const router = createBrowserRouter([
     element: <ProtectedRoute />,
     children: [
       {
-        path: PATHS.dashboard,
-        element: <DashboardPage />,
+        element: <AppLayout />,
+        children: [
+          {
+            path: PATHS.dashboard,
+            element: <DashboardPage />,
+          },
+        ],
       },
     ],
   },
