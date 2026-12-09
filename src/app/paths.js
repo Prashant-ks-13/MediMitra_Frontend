@@ -8,6 +8,8 @@ export const PATHS = {
   doctors: "/doctors",
   doctorBooking: "/doctors/:doctorId/book",
   appointmentDetails: "/appointments/:appointmentId",
+  family: "/family",
+  consents: "/consents",
 };
 
 export function doctorBookingPath(doctorId) {
