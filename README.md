@@ -50,7 +50,7 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | OTP verification | `/verify-otp` | Done |
 | MFA challenge | `/mfa` | Done |
 | Dashboard / health overview | `/dashboard` | Done |
-| Family & caregiver access | `/family` | Planned |
+| Family & caregiver access | `/family` | Done |
 | Medical records timeline | `/records` | Done |
 | Document upload | `/documents/upload` | Planned |
 | Extraction review & confirm | `/documents/:id/review` | Planned |
@@ -62,7 +62,7 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Lab order tracking & results | `/lab-orders/:id` | Planned |
 | Payment checkout | `/payments/:id/checkout` | Planned |
 | Payment & refund history | `/payments` | Planned |
-| Consent management | `/consents` | Planned |
+| Consent management | `/consents` | Done |
 | AI insights & progress reports | `/insights` | Planned |
 | AI assistant chat | `/assistant` | Planned |
 | Notifications | `/notifications` | Planned |
