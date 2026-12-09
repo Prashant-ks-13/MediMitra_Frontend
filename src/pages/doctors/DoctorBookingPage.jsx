@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { getDoctor } from "../../api/providerDirectoryApi.js";
-import { getDoctorSlots, bookAppointment, confirmPayment } from "../../api/schedulingApi.js";
+import { getDoctorSlots, bookAppointment } from "../../api/schedulingApi.js";
+import { createPaymentIntent } from "../../api/paymentsApi.js";
 import SlotPicker from "../../components/doctors/SlotPicker.jsx";
 import Button from "../../components/Button.jsx";
 import { formatMoney } from "../../lib/formatMoney.js";
-import { appointmentDetailsPath } from "../../app/paths.js";
+import { paymentCheckoutPath } from "../../app/paths.js";
 
 const MODES = [
   { value: "IN_PERSON", label: "In person" },
@@ -33,8 +34,13 @@ function DoctorBookingPage() {
     setSubmitting(true);
     try {
       const appointment = await bookAppointment({ doctor, slot: selectedSlot, mode, reason });
-      await confirmPayment(appointment.id);
-      navigate(appointmentDetailsPath(appointment.id));
+      const payment = await createPaymentIntent({
+        type: "APPOINTMENT",
+        referenceId: appointment.id,
+        amount: appointment.consultationFee,
+        description: `Consultation with ${doctor.fullName}`,
+      });
+      navigate(paymentCheckoutPath(payment.id));
     } catch (err) {
       setError(err.message);
       getDoctorSlots(doctorId).then(setSlots);
