@@ -2,11 +2,12 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { getLab, getLabTests } from "../../api/labDirectoryApi.js";
 import { getCollectionSlots, bookLabOrder } from "../../api/labOrderApi.js";
+import { createPaymentIntent } from "../../api/paymentsApi.js";
 import TestSelector from "../../components/labs/TestSelector.jsx";
 import CollectionSlotPicker from "../../components/labs/CollectionSlotPicker.jsx";
 import Button from "../../components/Button.jsx";
 import { formatMoney } from "../../lib/formatMoney.js";
-import { labOrderDetailsPath } from "../../app/paths.js";
+import { paymentCheckoutPath } from "../../app/paths.js";
 
 function LabBookingPage() {
   const { labId } = useParams();
@@ -36,7 +37,13 @@ function LabBookingPage() {
     try {
       const selectedTests = tests.filter((test) => selectedTestIds.includes(test.id));
       const order = await bookLabOrder({ lab, tests: selectedTests, collectionType, slot: selectedSlot });
-      navigate(labOrderDetailsPath(order.id));
+      const payment = await createPaymentIntent({
+        type: "LAB_ORDER",
+        referenceId: order.id,
+        amount: order.totalPrice,
+        description: `Lab tests at ${lab.name}`,
+      });
+      navigate(paymentCheckoutPath(payment.id));
     } finally {
       setSubmitting(false);
     }
