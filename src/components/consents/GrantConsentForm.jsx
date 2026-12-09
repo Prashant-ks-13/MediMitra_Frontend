@@ -35,8 +35,8 @@ function GrantConsentForm({ onGrant }) {
   }
 
   return (
-    <form className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm" onSubmit={handleSubmit}>
-      <p className="text-sm font-semibold text-slate-700">Grant access</p>
+    <form className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-700 dark:bg-slate-800" onSubmit={handleSubmit}>
+      <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">Grant access</p>
       <FormField label="Name" id="granteeName">
         <Input
           id="granteeName"
@@ -50,7 +50,7 @@ function GrantConsentForm({ onGrant }) {
           id="granteeType"
           value={form.granteeType}
           onChange={(event) => setForm((prev) => ({ ...prev, granteeType: event.target.value }))}
-          className="rounded-md border border-slate-300 px-3 py-2 text-sm"
+          className="rounded-md border border-slate-300 px-3 py-2 text-sm dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100"
         >
           {GRANTEE_TYPES.map((type) => (
             <option key={type} value={type}>
@@ -83,7 +83,9 @@ function GrantConsentForm({ onGrant }) {
             type="button"
             onClick={() => toggleScope(scope)}
             className={`rounded-md border px-3 py-1.5 text-xs ${
-              form.scopes.includes(scope) ? "border-brand-500 bg-brand-50 text-brand-700" : "border-slate-200 text-slate-600"
+              form.scopes.includes(scope)
+                ? "border-brand-500 bg-brand-50 text-brand-700 dark:border-brand-500 dark:bg-brand-900/40 dark:text-brand-300"
+                : "border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300"
             }`}
           >
             {scope}
