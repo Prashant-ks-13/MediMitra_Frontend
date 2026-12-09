@@ -19,7 +19,7 @@ export const NAV_SECTIONS = [
     items: [
       { label: "Doctors", path: PATHS.doctors, status: "active" },
       { label: "Lab tests", path: PATHS.labs, status: "active" },
-      { label: "Payments", path: "/payments", status: "planned" },
+      { label: "Payments", path: PATHS.payments, status: "active" },
     ],
   },
   {

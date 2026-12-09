@@ -13,7 +13,13 @@ export const PATHS = {
   labs: "/labs",
   labBooking: "/labs/:labId/book",
   labOrderDetails: "/lab-orders/:orderId",
+  payments: "/payments",
+  paymentCheckout: "/payments/:paymentId/checkout",
 };
+
+export function paymentCheckoutPath(paymentId) {
+  return `/payments/${paymentId}/checkout`;
+}
 
 export function doctorBookingPath(doctorId) {
   return `/doctors/${doctorId}/book`;

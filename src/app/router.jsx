@@ -15,6 +15,8 @@ import ConsentsPage from "../pages/consents/ConsentsPage.jsx";
 import LabsPage from "../pages/labs/LabsPage.jsx";
 import LabBookingPage from "../pages/labs/LabBookingPage.jsx";
 import LabOrderDetailsPage from "../pages/labOrders/LabOrderDetailsPage.jsx";
+import PaymentsPage from "../pages/payments/PaymentsPage.jsx";
+import PaymentCheckoutPage from "../pages/payments/PaymentCheckoutPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
 
@@ -84,6 +86,14 @@ export const router = createBrowserRouter([
           {
             path: PATHS.labOrderDetails,
             element: <LabOrderDetailsPage />,
+          },
+          {
+            path: PATHS.payments,
+            element: <PaymentsPage />,
+          },
+          {
+            path: PATHS.paymentCheckout,
+            element: <PaymentCheckoutPage />,
           },
         ],
       },
