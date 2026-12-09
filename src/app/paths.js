@@ -10,6 +10,9 @@ export const PATHS = {
   appointmentDetails: "/appointments/:appointmentId",
   family: "/family",
   consents: "/consents",
+  labs: "/labs",
+  labBooking: "/labs/:labId/book",
+  labOrderDetails: "/lab-orders/:orderId",
 };
 
 export function doctorBookingPath(doctorId) {
@@ -18,4 +21,12 @@ export function doctorBookingPath(doctorId) {
 
 export function appointmentDetailsPath(appointmentId) {
   return `/appointments/${appointmentId}`;
+}
+
+export function labBookingPath(labId) {
+  return `/labs/${labId}/book`;
+}
+
+export function labOrderDetailsPath(orderId) {
+  return `/lab-orders/${orderId}`;
 }
