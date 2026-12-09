@@ -57,9 +57,9 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Doctor directory & search | `/doctors` | Done |
 | Doctor slots & booking | `/doctors/:id/book` | Done |
 | Appointment details | `/appointments/:id` | Done |
-| Lab test catalogue | `/labs` | Planned |
-| Lab order booking | `/labs/:id/book` | Planned |
-| Lab order tracking & results | `/lab-orders/:id` | Planned |
+| Lab test catalogue | `/labs` | Done |
+| Lab order booking | `/labs/:id/book` | Done |
+| Lab order tracking & results | `/lab-orders/:id` | Done |
 | Payment checkout | `/payments/:id/checkout` | Planned |
 | Payment & refund history | `/payments` | Planned |
 | Consent management | `/consents` | Done |

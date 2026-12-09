@@ -12,6 +12,9 @@ import DoctorBookingPage from "../pages/doctors/DoctorBookingPage.jsx";
 import AppointmentDetailsPage from "../pages/appointments/AppointmentDetailsPage.jsx";
 import FamilyPage from "../pages/family/FamilyPage.jsx";
 import ConsentsPage from "../pages/consents/ConsentsPage.jsx";
+import LabsPage from "../pages/labs/LabsPage.jsx";
+import LabBookingPage from "../pages/labs/LabBookingPage.jsx";
+import LabOrderDetailsPage from "../pages/labOrders/LabOrderDetailsPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
 
@@ -69,6 +72,18 @@ export const router = createBrowserRouter([
           {
             path: PATHS.consents,
             element: <ConsentsPage />,
+          },
+          {
+            path: PATHS.labs,
+            element: <LabsPage />,
+          },
+          {
+            path: PATHS.labBooking,
+            element: <LabBookingPage />,
+          },
+          {
+            path: PATHS.labOrderDetails,
+            element: <LabOrderDetailsPage />,
           },
         ],
       },
