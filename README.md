@@ -60,8 +60,8 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Lab test catalogue | `/labs` | Done |
 | Lab order booking | `/labs/:id/book` | Done |
 | Lab order tracking & results | `/lab-orders/:id` | Done |
-| Payment checkout | `/payments/:id/checkout` | Planned |
-| Payment & refund history | `/payments` | Planned |
+| Payment checkout | `/payments/:id/checkout` | Done |
+| Payment & refund history | `/payments` | Done |
 | Consent management | `/consents` | Done |
 | AI insights & progress reports | `/insights` | Planned |
 | AI assistant chat | `/assistant` | Planned |
