@@ -25,8 +25,8 @@ export const NAV_SECTIONS = [
   {
     title: "Account",
     items: [
-      { label: "Family & caregivers", path: "/family", status: "planned" },
-      { label: "Consents", path: "/consents", status: "planned" },
+      { label: "Family & caregivers", path: PATHS.family, status: "active" },
+      { label: "Consents", path: PATHS.consents, status: "active" },
       { label: "Settings", path: "/settings", status: "planned" },
     ],
   },
