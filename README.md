@@ -24,6 +24,7 @@ This repository is the web frontend for the MediMitra platform. It talks to the 
 | Styling | Tailwind CSS |
 | Data layer | Typed API client, backed by a mock layer until backend endpoints are wired in |
 | State | React context + hooks for auth/session; local component state elsewhere |
+| Theming | Light/dark mode via Tailwind's class strategy, toggled in Settings and persisted per device |
 
 ## 2. Project structure
 
@@ -65,8 +66,8 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Consent management | `/consents` | Done |
 | AI insights & progress reports | `/insights` | Planned |
 | AI assistant chat | `/assistant` | Planned |
-| Notifications | `/notifications` | Planned |
-| Profile settings | `/settings` | Planned |
+| Notifications | `/notifications` | Done |
+| Profile settings (includes light/dark theme) | `/settings` | Done |
 
 ### Doctor portal
 
