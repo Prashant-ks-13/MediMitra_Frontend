@@ -53,8 +53,8 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Dashboard / health overview | `/dashboard` | Done |
 | Family & caregiver access | `/family` | Done |
 | Medical records timeline | `/records` | Done |
-| Document upload | `/documents/upload` | Planned |
-| Extraction review & confirm | `/documents/:id/review` | Planned |
+| Document upload | `/documents` | Done |
+| Extraction review & confirm | `/documents/:id/review` | Done |
 | Doctor directory & search | `/doctors` | Done |
 | Doctor slots & booking | `/doctors/:id/book` | Done |
 | Appointment details | `/appointments/:id` | Done |
@@ -64,7 +64,7 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 | Payment checkout | `/payments/:id/checkout` | Done |
 | Payment & refund history | `/payments` | Done |
 | Consent management | `/consents` | Done |
-| AI insights & progress reports | `/insights` | Planned |
+| AI insights & progress reports | `/insights` | Done |
 | AI assistant chat | `/assistant` | Planned |
 | Notifications | `/notifications` | Done |
 | Profile settings (includes light/dark theme) | `/settings` | Done |
