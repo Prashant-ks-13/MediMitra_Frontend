@@ -19,6 +19,9 @@ import PaymentsPage from "../pages/payments/PaymentsPage.jsx";
 import PaymentCheckoutPage from "../pages/payments/PaymentCheckoutPage.jsx";
 import NotificationsPage from "../pages/notifications/NotificationsPage.jsx";
 import SettingsPage from "../pages/settings/SettingsPage.jsx";
+import DocumentsPage from "../pages/documents/DocumentsPage.jsx";
+import DocumentReviewPage from "../pages/documents/DocumentReviewPage.jsx";
+import InsightsPage from "../pages/insights/InsightsPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
 
@@ -104,6 +107,18 @@ export const router = createBrowserRouter([
           {
             path: PATHS.settings,
             element: <SettingsPage />,
+          },
+          {
+            path: PATHS.documents,
+            element: <DocumentsPage />,
+          },
+          {
+            path: PATHS.documentReview,
+            element: <DocumentReviewPage />,
+          },
+          {
+            path: PATHS.insights,
+            element: <InsightsPage />,
           },
         ],
       },

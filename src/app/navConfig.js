@@ -12,8 +12,8 @@ export const NAV_SECTIONS = [
     title: "Health",
     items: [
       { label: "Medical records", path: PATHS.records, status: "active" },
-      { label: "Documents", path: "/documents", status: "planned" },
-      { label: "AI insights", path: "/insights", status: "planned" },
+      { label: "Documents", path: PATHS.documents, status: "active" },
+      { label: "AI insights", path: PATHS.insights, status: "active" },
       { label: "AI assistant", path: "/assistant", status: "planned" },
     ],
   },

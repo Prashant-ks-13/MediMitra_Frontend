@@ -17,7 +17,14 @@ export const PATHS = {
   paymentCheckout: "/payments/:paymentId/checkout",
   notifications: "/notifications",
   settings: "/settings",
+  documents: "/documents",
+  documentReview: "/documents/:documentId/review",
+  insights: "/insights",
 };
+
+export function documentReviewPath(documentId) {
+  return `/documents/${documentId}/review`;
+}
 
 export function paymentCheckoutPath(paymentId) {
   return `/payments/${paymentId}/checkout`;
