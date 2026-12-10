@@ -3,7 +3,10 @@ import { PATHS } from "./paths.js";
 export const NAV_SECTIONS = [
   {
     title: "Overview",
-    items: [{ label: "Dashboard", path: PATHS.dashboard, status: "active" }],
+    items: [
+      { label: "Dashboard", path: PATHS.dashboard, status: "active" },
+      { label: "Notifications", path: PATHS.notifications, status: "active" },
+    ],
   },
   {
     title: "Health",
@@ -27,7 +30,7 @@ export const NAV_SECTIONS = [
     items: [
       { label: "Family & caregivers", path: PATHS.family, status: "active" },
       { label: "Consents", path: PATHS.consents, status: "active" },
-      { label: "Settings", path: "/settings", status: "planned" },
+      { label: "Settings", path: PATHS.settings, status: "active" },
     ],
   },
 ];
