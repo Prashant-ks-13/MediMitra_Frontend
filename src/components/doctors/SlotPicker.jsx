@@ -14,7 +14,7 @@ function groupByDay(slots) {
 
 function SlotPicker({ slots, selectedSlotId, onSelect }) {
   if (slots.length === 0) {
-    return <p className="text-sm text-slate-400">No upcoming slots for this doctor.</p>;
+    return <p className="text-sm text-slate-400 dark:text-slate-500">No upcoming slots for this doctor.</p>;
   }
 
   const groups = groupByDay(slots);
@@ -23,7 +23,7 @@ function SlotPicker({ slots, selectedSlotId, onSelect }) {
     <div className="flex flex-col gap-4">
       {[...groups.entries()].map(([day, daySlots]) => (
         <div key={day}>
-          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400">{day}</p>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">{day}</p>
           <div className="flex flex-wrap gap-2">
             {daySlots.map((slot) => (
               <button
@@ -32,8 +32,8 @@ function SlotPicker({ slots, selectedSlotId, onSelect }) {
                 onClick={() => onSelect(slot)}
                 className={`rounded-md border px-3 py-1.5 text-sm ${
                   selectedSlotId === slot.id
-                    ? "border-brand-500 bg-brand-50 text-brand-700"
-                    : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
+                    ? "border-brand-500 bg-brand-50 text-brand-700 dark:border-brand-500 dark:bg-brand-900/40 dark:text-brand-300"
+                    : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
                 }`}
               >
                 {formatTime(slot.startAt)}

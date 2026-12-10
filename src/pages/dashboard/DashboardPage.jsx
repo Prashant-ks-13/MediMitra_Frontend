@@ -17,8 +17,8 @@ function DashboardPage() {
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-xl font-semibold text-slate-900">Welcome, {session?.email}</h1>
-        <p className="mt-1 text-sm text-slate-500">Here is what is happening with your health record.</p>
+        <h1 className="text-xl font-semibold text-slate-900 dark:text-slate-100">Welcome, {session?.email}</h1>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here is what is happening with your health record.</p>
       </div>
 
       {overview ? (
@@ -39,7 +39,7 @@ function DashboardPage() {
           <RecentInsights insights={overview.recentInsights} />
         </>
       ) : (
-        <p className="text-sm text-slate-400">Loading your dashboard…</p>
+        <p className="text-sm text-slate-400 dark:text-slate-500">Loading your dashboard…</p>
       )}
     </div>
   );

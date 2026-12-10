@@ -34,22 +34,22 @@ function PaymentCheckoutPage() {
   }
 
   if (payment === undefined) {
-    return <p className="text-sm text-slate-400">Loading…</p>;
+    return <p className="text-sm text-slate-400 dark:text-slate-500">Loading…</p>;
   }
 
   if (payment === null) {
-    return <p className="text-sm text-slate-400">Payment not found.</p>;
+    return <p className="text-sm text-slate-400 dark:text-slate-500">Payment not found.</p>;
   }
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="text-xl font-semibold text-slate-900">Checkout</h1>
+      <h1 className="text-xl font-semibold text-slate-900 dark:text-slate-100">Checkout</h1>
 
-      <div className="max-w-md rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-        <p className="text-sm text-slate-500">{payment.description}</p>
-        <p className="mt-1 text-2xl font-semibold text-slate-900">{formatMoney(payment.amount)}</p>
+      <div className="max-w-md rounded-xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+        <p className="text-sm text-slate-500 dark:text-slate-400">{payment.description}</p>
+        <p className="mt-1 text-2xl font-semibold text-slate-900 dark:text-slate-100">{formatMoney(payment.amount)}</p>
 
-        <p className="mt-6 mb-2 text-sm font-semibold text-slate-700">Pay with</p>
+        <p className="mt-6 mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Pay with</p>
         <PaymentMethodSelector method={method} onChange={setMethod} />
 
         <div className="mt-6 w-40">

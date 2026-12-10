@@ -6,7 +6,7 @@ function TestSelector({ tests, selectedIds, onToggle }) {
       {tests.map((test) => (
         <label
           key={test.id}
-          className="flex items-center justify-between rounded-md border border-slate-200 px-3 py-2 text-sm"
+          className="flex items-center justify-between rounded-md border border-slate-200 px-3 py-2 text-sm dark:border-slate-700 dark:text-slate-300"
         >
           <span className="flex items-center gap-2">
             <input
@@ -16,10 +16,10 @@ function TestSelector({ tests, selectedIds, onToggle }) {
             />
             <span>
               {test.name}
-              <span className="ml-2 text-xs text-slate-400">{test.category}</span>
+              <span className="ml-2 text-xs text-slate-400 dark:text-slate-500">{test.category}</span>
             </span>
           </span>
-          <span className="font-medium text-slate-900">{formatMoney(test.price)}</span>
+          <span className="font-medium text-slate-900 dark:text-slate-100">{formatMoney(test.price)}</span>
         </label>
       ))}
     </div>

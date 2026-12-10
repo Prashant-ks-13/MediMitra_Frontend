@@ -19,16 +19,16 @@ function RecordsPage() {
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-xl font-semibold text-slate-900">Medical records</h1>
-        <p className="mt-1 text-sm text-slate-500">
+        <h1 className="text-xl font-semibold text-slate-900 dark:text-slate-100">Medical records</h1>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
           Every visit, note, lab result and prescription in one timeline.
         </p>
       </div>
 
       {!encounters ? (
-        <p className="text-sm text-slate-400">Loading your records…</p>
+        <p className="text-sm text-slate-400 dark:text-slate-500">Loading your records…</p>
       ) : encounters.length === 0 ? (
-        <p className="text-sm text-slate-400">No visits recorded yet.</p>
+        <p className="text-sm text-slate-400 dark:text-slate-500">No visits recorded yet.</p>
       ) : (
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           <div className="flex flex-col gap-2 lg:col-span-1">

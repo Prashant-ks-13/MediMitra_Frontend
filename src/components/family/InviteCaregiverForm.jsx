@@ -27,8 +27,8 @@ function InviteCaregiverForm({ onInvite }) {
   }
 
   return (
-    <form className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm" onSubmit={handleSubmit}>
-      <p className="text-sm font-semibold text-slate-700">Invite a family member</p>
+    <form className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-700 dark:bg-slate-800" onSubmit={handleSubmit}>
+      <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">Invite a family member</p>
       <FormField label="Full name" id="caregiverName">
         <Input id="caregiverName" name="caregiverName" required value={form.caregiverName} onChange={handleChange} />
       </FormField>
@@ -45,7 +45,7 @@ function InviteCaregiverForm({ onInvite }) {
       <FormField label="Relationship" id="relationship">
         <Input id="relationship" name="relationship" required value={form.relationship} onChange={handleChange} />
       </FormField>
-      {error ? <p className="text-sm text-red-600">{error}</p> : null}
+      {error ? <p className="text-sm text-red-600 dark:text-red-400">{error}</p> : null}
       <div className="w-32">
         <Button type="submit" loading={submitting}>
           Send invite

@@ -15,6 +15,8 @@ export const PATHS = {
   labOrderDetails: "/lab-orders/:orderId",
   payments: "/payments",
   paymentCheckout: "/payments/:paymentId/checkout",
+  notifications: "/notifications",
+  settings: "/settings",
 };
 
 export function paymentCheckoutPath(paymentId) {
