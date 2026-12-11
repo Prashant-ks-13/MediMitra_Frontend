@@ -31,7 +31,7 @@ export function getDoctorSlots(doctorId) {
   });
 }
 
-export function bookAppointment({ doctor, slot, mode, reason }) {
+export function bookAppointment({ doctor, slot, mode, reason, patientEmail }) {
   return mockRequest(() => {
     const appointments = readAppointments();
     if (appointments.some((appointment) => appointment.slotId === slot.id)) {
@@ -46,6 +46,7 @@ export function bookAppointment({ doctor, slot, mode, reason }) {
       scheduledAt: slot.startAt,
       mode,
       reason,
+      patientEmail,
       status: "PENDING_PAYMENT",
       consultationFee: doctor.consultationFee,
     };
@@ -70,4 +71,40 @@ export function confirmPayment(appointmentId) {
 
 export function getAppointment(appointmentId) {
   return mockRequest(() => readAppointments().find((entry) => entry.id === appointmentId) ?? null);
+}
+
+const QUEUE_STATUSES = ["CONFIRMED", "CHECKED_IN", "COMPLETED"];
+
+export function getAppointmentQueue() {
+  return mockRequest(() =>
+    readAppointments()
+      .filter((appointment) => QUEUE_STATUSES.includes(appointment.status))
+      .sort((a, b) => new Date(a.scheduledAt) - new Date(b.scheduledAt)),
+  );
+}
+
+export function checkInAppointment(appointmentId) {
+  return mockRequest(() => {
+    const appointments = readAppointments();
+    const appointment = appointments.find((entry) => entry.id === appointmentId);
+    if (!appointment) {
+      throw new ApiError("Appointment not found.", "NOT_FOUND");
+    }
+    appointment.status = "CHECKED_IN";
+    writeAppointments(appointments);
+    return appointment;
+  });
+}
+
+export function completeAppointment(appointmentId) {
+  return mockRequest(() => {
+    const appointments = readAppointments();
+    const appointment = appointments.find((entry) => entry.id === appointmentId);
+    if (!appointment) {
+      throw new ApiError("Appointment not found.", "NOT_FOUND");
+    }
+    appointment.status = "COMPLETED";
+    writeAppointments(appointments);
+    return appointment;
+  });
 }
