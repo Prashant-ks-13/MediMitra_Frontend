@@ -1,5 +1,6 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import { NAV_SECTIONS } from "../app/navConfig.js";
+import { PATHS } from "../app/paths.js";
 
 function NavItem({ item }) {
   if (item.status === "planned") {
@@ -45,6 +46,12 @@ function Sidebar() {
           </div>
         ))}
       </nav>
+      <Link
+        to={PATHS.doctorAppointments}
+        className="mt-6 block px-3 text-xs font-medium text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"
+      >
+        Switch to doctor portal
+      </Link>
     </aside>
   );
 }

@@ -24,6 +24,11 @@ import DocumentReviewPage from "../pages/documents/DocumentReviewPage.jsx";
 import InsightsPage from "../pages/insights/InsightsPage.jsx";
 import ProtectedRoute from "./ProtectedRoute.jsx";
 import AppLayout from "./layouts/AppLayout.jsx";
+import DoctorLayout from "./layouts/DoctorLayout.jsx";
+import DoctorAppointmentsPage from "../pages/doctorPortal/DoctorAppointmentsPage.jsx";
+import DoctorAvailabilityPage from "../pages/doctorPortal/DoctorAvailabilityPage.jsx";
+import PreVisitSummaryPage from "../pages/doctorPortal/PreVisitSummaryPage.jsx";
+import VisitNotesPage from "../pages/doctorPortal/VisitNotesPage.jsx";
 
 export const router = createBrowserRouter([
   {
@@ -119,6 +124,27 @@ export const router = createBrowserRouter([
           {
             path: PATHS.insights,
             element: <InsightsPage />,
+          },
+        ],
+      },
+      {
+        element: <DoctorLayout />,
+        children: [
+          {
+            path: PATHS.doctorAppointments,
+            element: <DoctorAppointmentsPage />,
+          },
+          {
+            path: PATHS.doctorAvailability,
+            element: <DoctorAvailabilityPage />,
+          },
+          {
+            path: PATHS.doctorAppointmentSummary,
+            element: <PreVisitSummaryPage />,
+          },
+          {
+            path: PATHS.doctorAppointmentNotes,
+            element: <VisitNotesPage />,
           },
         ],
       },
