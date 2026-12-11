@@ -20,7 +20,19 @@ export const PATHS = {
   documents: "/documents",
   documentReview: "/documents/:documentId/review",
   insights: "/insights",
+  doctorAvailability: "/doctor/availability",
+  doctorAppointments: "/doctor/appointments",
+  doctorAppointmentSummary: "/doctor/appointments/:appointmentId/summary",
+  doctorAppointmentNotes: "/doctor/appointments/:appointmentId/notes",
 };
+
+export function doctorAppointmentSummaryPath(appointmentId) {
+  return `/doctor/appointments/${appointmentId}/summary`;
+}
+
+export function doctorAppointmentNotesPath(appointmentId) {
+  return `/doctor/appointments/${appointmentId}/notes`;
+}
 
 export function documentReviewPath(documentId) {
   return `/documents/${documentId}/review`;

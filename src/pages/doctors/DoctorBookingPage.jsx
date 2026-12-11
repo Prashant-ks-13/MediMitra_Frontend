@@ -7,6 +7,7 @@ import SlotPicker from "../../components/doctors/SlotPicker.jsx";
 import Button from "../../components/Button.jsx";
 import { formatMoney } from "../../lib/formatMoney.js";
 import { paymentCheckoutPath } from "../../app/paths.js";
+import { useAuth } from "../../context/AuthContext.jsx";
 
 const MODES = [
   { value: "IN_PERSON", label: "In person" },
@@ -16,6 +17,7 @@ const MODES = [
 function DoctorBookingPage() {
   const { doctorId } = useParams();
   const navigate = useNavigate();
+  const { session } = useAuth();
   const [doctor, setDoctor] = useState(null);
   const [slots, setSlots] = useState(null);
   const [selectedSlot, setSelectedSlot] = useState(null);
@@ -33,7 +35,13 @@ function DoctorBookingPage() {
     setError("");
     setSubmitting(true);
     try {
-      const appointment = await bookAppointment({ doctor, slot: selectedSlot, mode, reason });
+      const appointment = await bookAppointment({
+        doctor,
+        slot: selectedSlot,
+        mode,
+        reason,
+        patientEmail: session?.email,
+      });
       const payment = await createPaymentIntent({
         type: "APPOINTMENT",
         referenceId: appointment.id,
