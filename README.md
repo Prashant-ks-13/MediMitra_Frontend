@@ -73,10 +73,12 @@ Pages are grouped by the actor who uses them, matching the backend's actor model
 
 | Page | Route | Status |
 | --- | --- | --- |
-| Availability management | `/doctor/availability` | Planned |
-| Appointment queue & check-in | `/doctor/appointments` | Planned |
-| Patient pre-visit summary | `/doctor/appointments/:id/summary` | Planned |
-| Visit notes & e-prescription | `/doctor/appointments/:id/notes` | Planned |
+| Availability management | `/doctor/availability` | Done |
+| Appointment queue & check-in | `/doctor/appointments` | Done |
+| Patient pre-visit summary | `/doctor/appointments/:id/summary` | Done |
+| Visit notes & e-prescription | `/doctor/appointments/:id/notes` | Done |
+
+The doctor portal is reachable from "Switch to doctor portal" in the patient sidebar. There is no real role separation yet — any signed-in session can open it; a `DOCTOR` role check against the backend's actual auth claims is future work.
 
 ### Lab staff portal
 
